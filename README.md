@@ -4,23 +4,27 @@
 
 *Strike the earth. Reforge the engine.*
 
-We reverse engineer Dwarf Fortress and test faster simulation algorithms in Rust. We want fortresses with thousands of dwarves to stay playable, right down to the last cat chasing a rat across a crowded bridge.
+> Urist McMechanic cancels Haul Gear. Still waiting for the next tick.
+
+Urist has been crossing the same bridge for three minutes. In that time, you have made tea. Urist has advanced one tile.
+
+We're reverse engineering Dwarf Fortress and testing faster simulation algorithms in Rust. Our ambition is a playable fortress of thousands of dwarves, each with a job, a grievance and a perfectly good reason to be on that bridge.
 
 ## Why the fortress slows down
 
 When a simulation tick takes longer, a dwarf takes more real time to finish the same job. A smoother display alone cannot get the ore to the furnace any sooner. We measure how long each tick takes, including the slow ones.
 
-## What can we skip without changing the story?
+## Who shut the door?
 
-Put 400 dwarves in one hall and there are 79,800 possible pairs. Suppose two dwarves could see each other a moment ago. Neither has moved. Can we reuse the answer?
+Put 400 dwarves in one hall and there are 79,800 possible pairs. Last tick, Urist could see the mayor through an open doorway. Neither has moved. Can we reuse the answer?
 
-Someone might have closed a door.
+The bookkeeper just shut the door.
 
-That's the kind of detail an optimization has to preserve. The pair count illustrates the problem. It doesn't tell us how many checks the game actually performs.
+That's the catch. If our shortcut lets Urist see through solid oak, it fails. The pair count illustrates the scale of the problem. We still have to measure which checks the game actually makes.
 
 ![RE:Forge.rs — machining a gear, studying a blueprint and dismantling a gearbox](artwork/banners/v2.4/reforge-rs.png)
 
-## How we test an idea
+## Work orders
 
 1. Measure the running game to find expensive work.
 2. Reproduce a small part of that work in a standalone benchmark.
