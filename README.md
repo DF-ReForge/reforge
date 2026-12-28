@@ -4,6 +4,8 @@
 
 *Strike the earth. Reforge the engine.*
 
+[Urist's roadmap](ROADMAP.md) · [Similar projects](SIMILAR-PROJECTS.md) · [Banner gallery](artwork/README.md)
+
 > Urist McMechanic cancels Haul Gear. Still waiting for the next tick.
 
 Urist has been crossing the same bridge for three minutes. In that time, you have made tea. Urist has advanced one tile.
@@ -49,6 +51,6 @@ Our ambition is simple. By the time Urist gets the gear to the workshop, your te
 
 > Urist McMechanic cancels Install Gear Assembly. Needs mechanisms.
 
-**Research status** — Thousands of dwarves is our goal. We have no verified in-game speedup to announce yet. This public repository shares our approach and [banner gallery](artwork/README.md). The research code is private.
+**Research status** — Thousands of dwarves is our goal. We have no verified in-game speedup to announce yet. The research code is private. [Urist's roadmap](ROADMAP.md) follows the investigation from the migrant wave to the next experiment. [Similar projects](SIMILAR-PROJECTS.md) introduces the people whose work we're learning from.
 
 RE:Forge is an independent community project unaffiliated with Bay 12 Games, Kitfox Games or DFHack.
