@@ -6,6 +6,12 @@
 
 [![The workshop mechanic fitting a brass gear](avatar/df-reforge.png)](avatar/mechanic.png)
 
+## v2.10 · Workshop noises
+
+The mill hums. The gearbox clanks. Urist is still thinking.
+
+![RE:Forge.rs — between a buzzing mill and a clanking gearbox, Urist leans over the upside-down watermill plans and scratches his head](banners/v2.10/reforge-rs.png)
+
 ## v2.9 · Hmmm?
 
 Urist suspects a problem with gravity.
