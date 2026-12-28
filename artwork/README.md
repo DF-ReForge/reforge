@@ -6,6 +6,12 @@
 
 [![The workshop mechanic fitting a brass gear](avatar/df-reforge.png)](avatar/mechanic.png)
 
+## v2.6 · The waterwheel plans
+
+The runes say which way up to hold the plans. Urist skipped that part.
+
+![RE:Forge.rs — Urist holds an upside-down waterwheel plan with a gear train and tiny runic notes](banners/v2.6/reforge-rs.png)
+
 ## v2.5 · Reverse engineering
 
 Urist insists the plans are the right way up.
