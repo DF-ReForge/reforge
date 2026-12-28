@@ -6,6 +6,12 @@
 
 [![The workshop mechanic fitting a brass gear](avatar/df-reforge.png)](avatar/mechanic.png)
 
+## v2.8 · Back to the drawing board
+
+Urist has checked the axes twice. Nobody has checked the roof.
+
+![RE:Forge.rs — Urist points to the coordinate axes on an upside-down watermill plan pinned to a drafting table](banners/v2.8/reforge-rs.png)
+
 ## v2.7 · This way up
 
 Urist has designated the ceiling as a floor.
