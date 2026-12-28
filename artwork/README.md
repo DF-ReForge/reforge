@@ -6,6 +6,12 @@
 
 [![The workshop mechanic fitting a brass gear](avatar/df-reforge.png)](avatar/mechanic.png)
 
+## v2.5 · Reverse engineering
+
+Urist insists the plans are the right way up.
+
+![RE:Forge.rs — a machinist cuts a gear while Urist studies an upside-down minecart blueprint](banners/v2.5/reforge-rs.png)
+
 ## v2.4
 
 ![RE:Forge.rs v2.4](banners/v2.4/reforge-rs.png)
