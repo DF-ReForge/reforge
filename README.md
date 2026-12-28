@@ -36,7 +36,7 @@ If our shortcut lets Urist see through solid oak, it fails. If we throw away eve
 
 And those 79,800 pairs are *possible* pairs. In a crowded arena, we found the game spending a good deal of time on one particular sight check. In a working fortress with far more creatures scattered about, the same check took up very little of the simulation thread's time. A headcount alone would have sent us digging in the wrong place.
 
-![RE:Forge.rs — machining a gear, studying a blueprint and dismantling a gearbox](artwork/banners/v2.4/reforge-rs.png)
+![RE:Forge.rs — Urist puzzles over upside-down plans between a buzzing mill and a clanking gearbox](artwork/banners/v2.11/reforge-rs.png)
 
 ## Work orders from the mechanics' guild
 

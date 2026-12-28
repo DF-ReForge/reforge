@@ -6,6 +6,13 @@
 
 [![The workshop mechanic fitting a brass gear](avatar/df-reforge.png)](avatar/mechanic.png)
 
+## v2.11 · The workshop
+
+The current [RE:Forge.rs developer banner](banners/v2.11/reforge-rs.png).
+The plans are sharper. Urist is still holding out for a second opinion.
+
+![RE:Forge.rs — Urist studies an upside-down watermill plan between the machinist and the mechanic](banners/v2.11/reforge-rs.png)
+
 ## v2.10 · Workshop noises
 
 The mill hums. The gearbox clanks. Urist is still thinking.
