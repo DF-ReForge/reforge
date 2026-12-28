@@ -6,6 +6,12 @@
 
 [![The workshop mechanic fitting a brass gear](avatar/df-reforge.png)](avatar/mechanic.png)
 
+## v2.7 · This way up
+
+Urist has designated the ceiling as a floor.
+
+![RE:Forge.rs — Urist holds the watermill plans upside down, with the dwarf’s boots at the top and the chimney pointing down](banners/v2.7/reforge-rs.png)
+
 ## v2.6 · The waterwheel plans
 
 The runes say which way up to hold the plans. Urist skipped that part.
