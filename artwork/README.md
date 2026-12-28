@@ -6,6 +6,12 @@
 
 [![The workshop mechanic fitting a brass gear](avatar/df-reforge.png)](avatar/mechanic.png)
 
+## v2.9 · Hmmm?
+
+Urist suspects a problem with gravity.
+
+![RE:Forge.rs — Urist scratches his head while pointing at the axes on his upside-down watermill plans](banners/v2.9/reforge-rs.png)
+
 ## v2.8 · Back to the drawing board
 
 Urist has checked the axes twice. Nobody has checked the roof.
